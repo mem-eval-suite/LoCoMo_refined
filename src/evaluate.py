@@ -336,7 +336,12 @@ def _coerce_index_value(value: Any) -> int | None:
 
 
 def _normalize_metrics(metrics: Sequence[str]) -> set[str]:
-    normalized = {str(metric).strip().lower() for metric in metrics if str(metric).strip()}
+    normalized = {
+        part.strip().lower()
+        for metric in metrics
+        for part in str(metric).split(",")
+        if part.strip()
+    }
     unknown = normalized - SUPPORTED_PUBLIC_METRICS
     if unknown:
         raise ValueError(f"unknown metrics requested: {', '.join(sorted(unknown))}")
