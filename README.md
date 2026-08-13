@@ -48,7 +48,7 @@ This release focuses on two changes: a stricter LLM judge and a cleaner QA set.
 |---|---|---|
 | QA quality | Contains noisy or ambiguous samples | 337 samples revised after AI screening and human audit, covering issues such as ambiguous wording, reversed subject-object relationships, and time information inconsistent with the original conversations |
 | Judge behavior | Boundaries are too loose for memory evaluation | Stricter judge with clearer correctness rules |
-| Temporal answers | Can gloss over vague conversion or unsupported extra detail | Requires strict temporal granularity alignment |
+| Temporal answers | Can overlook temporal granularity mismatches or unsupported extra details | Requires strict temporal granularity alignment |
 | List / set answers | Can allow partial or over-extended answers to pass | Requires required information to be covered without unsupported additions |
 | Evaluation | Original setup | Unified scripts for lexical and LLM-judge metrics |
 
