@@ -113,7 +113,7 @@ Create a Python 3.11 environment:
 cd /path/to/LoCoMo_refined
 conda create -n locomo-refined python=3.11 -y
 conda activate locomo-refined
-pip install openai tenacity
+python -m pip install -r requirements.txt
 export LOCOMO_PYTHON_BIN="$(which python)"
 ```
 
