@@ -52,7 +52,7 @@ This release focuses on two changes: a stricter LLM judge and a cleaner QA set.
 | List / set answers | Can allow partial or over-extended answers to pass | Requires required information to be covered without unsupported additions |
 | Evaluation | Original setup | Unified scripts for lexical and LLM-judge metrics |
 
-#### 1. ⚖️ A stricter judger
+#### 1. ⚖️ A stricter judge
 
 The refined judge is built around one principle:
 
