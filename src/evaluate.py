@@ -72,8 +72,6 @@ class _ProgressReporter:
                 self._render(force=True)
             print(file=self.stream, flush=True)
             return
-        if self.completed not in {0, 1} and self.completed % 100 != 0:
-            print(f"{self.label}: {self.completed}/{self.total}", file=self.stream, flush=True)
 
     def _render(self, *, force: bool = False) -> None:
         now = time.monotonic()
